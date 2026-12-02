@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CRUD Data Mahasiswa</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🎓 Data Mahasiswa</h1>
+            <p>Sistem Informasi Manajemen Data Mahasiswa</p>
+        </header>
+
+        <section class="form-container">
+            <h2>Tambah Data Mahasiswa</h2>
+
+            <form id="formMahasiswa">
+
+                <input type="hidden" id="id">
+
+                <input
+                    type="text"
+                    id="nama"
+                    placeholder="Nama Mahasiswa"
+                    required
+                >
+
+                <input
+                    type="Nim"
+                    id="Nim"
+                    placeholder="Nim"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="jurusan"
+                    placeholder="Jurusan"
+                    required
+                >
+
+                <input
+                    type="Number"
+                    id="Tahun Angkatan"
+                    placeholder="Tahun Angkatan"
+                    min="2000"
+                    max="2030"
+                    required
+                >
+                <button type="submit" id="btnSimpan">
+                    Tambah Data
+                </button>
+
+            </form>
+        </section>
+
+        <section class="table-container">
+
+            <h2>Daftar Mahasiswa</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Mahasiswa</th>
+                        <th>Nim</th>
+                        <th>Jurusan</th>
+                        <th>Tahun angkatan</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tabelMahasiswa">
+                    <tr>
+                        <td colspan="5">Memuat data...</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+        <footer>
+            <p>CRUD Mahasiswa | Praktikum Pemrograman Web</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
